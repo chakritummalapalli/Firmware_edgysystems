@@ -1,0 +1,88 @@
+{
+  "device_type": "solis_inverter",
+  "word_order": "BIG",
+  "byte_order": "BIG",
+  "register_blocks": {
+    "Block_A_Power_Data": {
+      "function_code": 3,
+      "start_address": 33026,
+      "register_count": 11,
+      "tags": {
+        "inverter_energy_total": {
+          "offset": 0,
+          "count": 2,
+          "datatype": "uint32",
+          "scale_factor": 1
+        },
+        "inverter_active_power": {
+          "offset": 9,
+          "count": 2,
+          "datatype": "int32",
+          "scale_factor": 1
+        }
+      }
+    },
+    "Block_B_Volt_Current_Freq": {
+      "function_code": 3,
+      "start_address": 33072,
+      "register_count": 7,
+      "tags": {
+        "inverter_voltage_p1": {
+          "offset": 0,
+          "count": 1,
+          "datatype": "uint16",
+          "scale_factor": 0.1
+        },
+        "inverter_voltage_p2": {
+          "offset": 1,
+          "count": 1,
+          "datatype": "uint16",
+          "scale_factor": 0.1
+        },
+        "inverter_voltage_p3": {
+          "offset": 2,
+          "count": 1,
+          "datatype": "uint16",
+          "scale_factor": 0.1
+        },
+        "inverter_current_p1": {
+          "offset": 3,
+          "count": 1,
+          "datatype": "uint16",
+          "scale_factor": 0.1
+        },
+        "inverter_frequency": {
+          "offset": 6,
+          "count": 1,
+          "datatype": "uint16",
+          "scale_factor": 0.01
+        }
+      }
+    },
+    "Block_C_Status_Temp_Energy": {
+      "function_code": 3,
+      "start_address": 33093,
+      "register_count": 47,
+      "tags": {
+        "inverter_internal_temp": {
+          "offset": 0,
+          "count": 1,
+          "datatype": "int16",
+          "scale_factor": 0.1
+        },
+        "inverter_status_code": {
+          "offset": 3,
+          "count": 1,
+          "datatype": "uint16",
+          "scale_factor": 1
+        },
+        "inverter_energy_today": {
+          "offset": 46,
+          "count": 1,
+          "datatype": "uint16",
+          "scale_factor": 0.1
+        }
+      }
+    }
+  }
+}

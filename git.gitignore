@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Database
+solis_data.db
+
+# IDE files (VS Code)
+.vscode/

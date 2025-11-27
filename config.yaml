@@ -1,0 +1,56 @@
+# -----------------------------------------------
+# Solis Gateway - Main Configuration
+# -----------------------------------------------
+
+# General application settings
+app:
+  poll_interval: 2  # Time in seconds between polling cycles
+  log_level: "INFO"   # DEBUG, INFO, WARNING, ERROR, CRITICAL
+
+# Set to true to run without real hardware
+simulation_mode: true 
+
+# MQTT Broker Configuration
+mqtt:
+  broker_address: "localhost"
+  broker_port: 1883
+  username: "your-mqtt-username"
+  password: "your-mqtt-password"
+  base_topic: "N/site" # UDM tags will be appended (e.g., N/site/inverter_active_power)
+  client_id: "solis_gateway_pi5"
+  retain_messages: true
+
+# Local SQLite Database
+database:
+  filepath: "./solis_data.db"
+
+# FastAPI REST API
+api:
+  host: "0.0.0.0"
+  port: 8000
+
+# -----------------------------------------------
+# Device Connection Definitions
+# -----------------------------------------------
+# Add or remove devices here.
+# The 'mapper' key links to the JSON mapping file.
+# -----------------------------------------------
+
+devices:
+  solis_inverter:
+    enabled: true
+    mapper: "solis_udm_mapping.json"
+    modbus:
+      type: "tcp" # 'rtu' or 'tcp'
+      host: "192.168.1.100"
+      port: 502
+      slave_id: 1
+
+  bastec_controller:
+    enabled: true
+    mapper: "bastec_registers_example.json"
+    modbus:
+      type: "tcp"
+      host: "192.168.1.101"
+      port: 502
+      slave_id: 2

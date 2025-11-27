@@ -1,0 +1,90 @@
+[
+  {
+    "description": "HVAC Mode (0=Off, 1=Cool, 2=Heat, 3=Fan)",
+    "register": 1001,
+    "count": 1,
+    "datatype": "uint16",
+    "scale": 1,
+    "unit": "Mode",
+    "source": "bastec",
+    "udm_tag": "hvac_mode",
+    "brick_type": "Mode_Sensor"
+  },
+  {
+    "description": "HVAC Fan Speed",
+    "register": 1002,
+    "count": 1,
+    "datatype": "uint16",
+    "scale": 1,
+    "unit": "%",
+    "source": "bastec",
+    "udm_tag": "hvac_fan_speed",
+    "brick_type": "Fan_Speed_Sensor"
+  },
+  {
+    "description": "HVAC Room Temperature",
+    "register": 1003,
+    "count": 1,
+    "datatype": "int16",
+    "scale": 0.1,
+    "unit": "C",
+    "source": "bastec",
+    "udm_tag": "hvac_room_temp",
+    "brick_type": "Temperature_Sensor"
+  },
+  {
+    "description": "HVAC Setpoint Temperature",
+    "register": 1004,
+    "count": 1,
+    "datatype": "int16",
+    "scale": 0.1,
+    "unit": "C",
+    "source": "bastec",
+    "udm_tag": "hvac_setpoint_temp",
+    "brick_type": "Temperature_Setpoint"
+  },
+  {
+    "description": "Heat Pump Active Power",
+    "register": 2001,
+    "count": 2,
+    "datatype": "int32",
+    "scale": 1,
+    "unit": "W",
+    "source": "bastec",
+    "udm_tag": "heatpump_active_power",
+    "brick_type": "Active_Power_Sensor"
+  },
+  {
+    "description": "Heat Pump Water Flow Temperature",
+    "register": 2003,
+    "count": 1,
+    "datatype": "int16",
+    "scale": 0.1,
+    "unit": "C",
+    "source": "bastec",
+    "udm_tag": "heatpump_water_temp_flow",
+    "brick_type": "Temperature_Sensor"
+  },
+  {
+    "description": "Heat Pump Water Return Temperature",
+    "register": 2004,
+    "count": 1,
+    "datatype": "int16",
+    "scale": 0.1,
+    "unit": "C",
+    "source": "bastec",
+    "udm_tag": "heatpump_water_temp_return",
+    "brick_type": "Temperature_Sensor"
+  },
+  {
+    "description": "Heat Pump Alarm Status",
+    "register": 2005,
+    "count": 1,
+    "datatype": "uint16",
+    "scale": 1,
+    "unit": "Code",
+    "source": "bastec",
+    "udm_tag": "heatpump_alarm_code",
+    "brick_type": "Fault_Sensor"
+  }
+]

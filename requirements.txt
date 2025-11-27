@@ -1,0 +1,6 @@
+paho-mqtt
+pymodbus
+pyyaml
+fastapi
+uvicorn[standard]
+sqlalchemy
